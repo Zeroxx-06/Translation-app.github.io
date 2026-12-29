@@ -1,0 +1,6 @@
+{
+  "name": "FOREVER Translate Studio",
+  "description": "One Video. Every Language. Forever. Private AI-powered multilingual video translation, realistic neural voice dubbing, subtitle studio, watermark compositing, and FFmpeg MP4 export platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

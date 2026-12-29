@@ -1,0 +1,8 @@
+# Architecture — FOREVER Translate Studio
+
+- **Frontend**: React 19 + TypeScript + Tailwind CSS v4 (`Plus Jakarta Sans`, `DM Sans`, `JetBrains Mono`). 16 modular views covering import, batch queues, transcript/translation editors, voice studio, multi-speaker assignment, subtitle studio, preview/synchronization, watermark calibration, export center, history, and settings.
+- **Backend**: Express + TypeScript (`server.ts`) with Vite middleware in development, streaming multipart uploads (`multer` disk storage up to 2 GB), byte-range HTTP `206` video streaming for smooth seeking, and strict `path.resolve` + `path.sep` boundary confinement on all file routes.
+- **Database**: Local SQLite (`node:sqlite` `DatabaseSync`) storing `projects`, `jobs`, `outputs`, `settings`, and `history_events` using parameterized SQL statements.
+- **Media Engine (`server/ffmpeg.ts`)**: Safe `spawn()` wrapper around `ffmpeg` and `ffprobe` (never `shell: true`). Handles sample generation, thumbnail extraction, `16kHz` WAV audio extraction, `atempo` sync, `sidechaincompress` ducking, `loudnorm`, ASS subtitle burn-in, exact top-right FOREVER logo watermark compositing, and post-render FFprobe verification.
+- **AI Adapter (`server/gemini.ts`)**: Server-side `@google/genai` SDK using `gemini-3.5-transcribe`, `gemini-helium` (structured JSON), `gemini-3.8-flash-lite-tts` (single-speaker WAV), and `gemini-3.8-flash-tts` (multi-speaker dialogue). API keys remain strictly server-side.
+- **Shared Pure Math (`src/utils/studioMath.ts`)**: Deterministic, unit-tested watermark geometry scaling, SRT/VTT/ASS formatters, synchronization tempo planner, batch matrix expansion, and file validation.

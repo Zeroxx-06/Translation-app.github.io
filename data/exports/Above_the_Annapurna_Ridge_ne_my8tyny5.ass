@@ -1,0 +1,16 @@
+[Script Info]
+Title: FOREVER Translate Studio Export
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,44,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA6000000,0,0,0,0,100,100,0,0,3,2,1,2,96,96,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:04.10,Default,Speaker 1,0,0,0,,बादलहरूभन्दा माथि, हिमाली शृङ्खलाले बिहानको पहिलो किरण समेट्छ।
+Dialogue: 0,0:00:04.50,0:00:08.20,Default,Speaker 1,0,0,0,,हरेक उपत्यकामा हावा, हिउँ र पुस्तौँको धैर्यले कोरिएको कथा लुकेको छ।
+Dialogue: 0,0:00:08.60,0:00:11.70,Default,Speaker 2,0,0,0,,FOREVER Translate Studio मार्फत यो चलचित्र आफ्नो मूल भावना नगुमाई हरेक भाषामा बोल्छ।

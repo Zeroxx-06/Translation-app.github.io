@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-canvas: #080A0F;
+  --color-surface: #11151D;
+  --color-surface-elevated: #161B25;
+  --color-surface-hover: #1C2230;
+  --color-line: #252B36;
+  --color-line-subtle: #1A202B;
+  --color-ink: #FFFFFF;
+  --color-ink-muted: #A0A7B4;
+  --color-ink-dim: #6C7484;
+  --color-accent: #B7F36B;
+  --color-accent-hover: #C8F78A;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #080A0F;
+    color: #FFFFFF;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #B7F36B;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #252B36 #080A0F;
+  }
+
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #080A0F;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: #252B36;
+    border-radius: 9999px;
+    border: 2px solid #080A0F;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background-color: #363F4E;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.panel-hairline {
+  background-color: #11151D;
+  border: 1px solid #252B36;
+}
+
+.input-studio {
+  background-color: #0B0E14;
+  border: 1px solid #252B36;
+  color: #FFFFFF;
+  transition: border-color 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.input-studio:focus {
+  border-color: #B7F36B;
+  outline: none;
+}
+
+.btn-accent {
+  background-color: #B7F36B;
+  color: #080A0F;
+  font-weight: 600;
+  transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1), transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-accent:hover:not(:disabled) {
+  background-color: #C8F78A;
+}
+
+.btn-accent:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn-accent:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
